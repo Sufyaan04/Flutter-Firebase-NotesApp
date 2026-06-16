@@ -1,16 +1,63 @@
-# notes_app
+# Flutter Firebase Notes App
 
-A new Flutter project.
+A realtime Notes Application built using Flutter and Firebase.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+* Firebase Authentication
 
-A few resources to get you started if this is your first Flutter project:
+  * Email & Password Signup
+  * Email & Password Login
+  * Logout
+  * Auto Login
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* Cloud Firestore
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+  * Create Notes
+  * Read Notes
+  * Update Notes
+  * Delete Notes
+
+* Realtime Updates using StreamBuilder and snapshots()
+
+* Search Notes
+
+* Profile Screen
+
+  * User Email
+  * User UID
+  * Total Notes Count
+
+* Secure Firestore Rules
+
+## Tech Stack
+
+* Flutter
+* Firebase Authentication
+* Cloud Firestore
+
+## What I Learned
+
+* Flutter + Firebase Setup
+* Firebase Authentication
+* Firestore CRUD Operations
+* Realtime Data Streams
+* User-specific Data Modeling
+* Firestore Security Rules
+
+## Project Structure
+
+lib/
+├── main.dart
+├── screens/
+│ ├── login_screen.dart
+│ ├── signup_screen.dart
+│ ├── notes_screen.dart
+│ └── profile_screen.dart
+
+## Future Improvements
+
+* Profile Pictures using Firebase Storage
+* Dark Mode
+* Categories & Tags
+* Rich Text Notes
